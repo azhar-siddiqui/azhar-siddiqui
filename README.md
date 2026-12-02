@@ -1,16 +1,20 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=28&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Azhar+Sayyed;Full+Stack+Engineer;Logistics+%C2%B7+Maritime+%C2%B7+Banking+%C2%B7+Healthcare" alt="Typing animation" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=28&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&lines=Azhar+Sayyed;Founder+%40+CentLabs+Pro;Full+Stack+Product+Engineer;Logistics+%C2%B7+Maritime+%C2%B7+Banking+%C2%B7+Healthcare" alt="Typing animation" />
 
 <br/>
 
-**Full Stack Engineer** · I own features end to end, from the user's problem to production
+**Founder of [CentLabs Pro](https://centlabspro.com)** · **Full Stack Product Engineer**
 
-📍 Aurangabad, India &nbsp;·&nbsp; 🟢 Open to Work (on-site in Pune, anywhere in India, or remote)
+I use AI to build on any stack, and I own features end to end, from the user's problem to production
+
+📍 Aurangabad, India (IST, UTC+5:30) &nbsp;·&nbsp; 🟢 Open to Work (on-site in Pune, anywhere in India, or remote)
 
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-azharsayyed.in-0ea5e9?style=for-the-badge&logo=safari&logoColor=white)](https://www.azharsayyed.in)
+[![CentLabs Pro](https://img.shields.io/badge/CentLabs_Pro-centlabspro.com-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://centlabspro.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Azhar_Sayyed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/azhar-sayyed-673147179)
 [![Email](https://img.shields.io/badge/Email-azhartsiddiqui%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:azhartsiddiqui@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-azhar--siddiqui-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/azhar-siddiqui)
 
@@ -20,16 +24,21 @@
 
 ## Professional Overview
 
-Full Stack Engineer shipping production software since **2023** across **logistics, maritime, banking, and healthcare**. I own a feature end to end: find out what the user actually needs, write the plan before the code, build the screen and the API behind it, test it, and release it. Since April 2026 I have been building **[CentLabs Pro](https://centlabspro.com)**, offline software that pathology labs use every working day.
+Full Stack Product Engineer shipping production software since **2023** across **logistics, maritime, banking, and healthcare**. I own a feature end to end: find out what the user actually needs, write the plan before the code, build the screen and the API behind it, test it, and release it.
 
-|                                |                                       |
-| :----------------------------: | :-----------------------------------: |
-| **3+** Years in production     | **10–15** Labs use CentLabs Pro daily |
-| **6** Industries served        |   **8** Client & product builds       |
+Since April 2026 I am the **founder of [CentLabs Pro](https://centlabspro.com)**, offline software that pathology labs run their daily work on. Today **30 to 35 lab owners** use it, and more labs are coming on board every month.
+
+My main stack is **TypeScript, React, Next.js, Node.js, Prisma, and PostgreSQL**. I care about correctness over speed: the result a doctor reads must be the result that was approved.
+
+|                                    |                                              |
+| :--------------------------------: | :------------------------------------------: |
+| **3+** Years in production         | **30–35** Lab owners on CentLabs Pro 📈       |
+| **4** Industries in production     | **Founder** & sole builder of CentLabs Pro   |
 
 **Core Competencies**
 
 - Full-stack product engineering — end to end ownership from the screen, through the API, to production
+- Founding and running a product: talking to lab owners, deciding what to build next, shipping it, and supporting it
 - Building **offline-first** desktop software with locked, signed records and encrypted local backups
 - Translating ambiguous user requirements into a written plan, then into shipped features
 - Delivering **maritime fleet dashboards**, **supply chain workflows**, **banking CRM screens**, and **healthcare lab operations**
@@ -39,7 +48,7 @@ Full Stack Engineer shipping production software since **2023** across **logisti
 
 ## Technical Expertise
 
-### Coding Tools
+### AI Coding Tools
 
 ![Claude](https://img.shields.io/badge/Claude_Code-CC785C?style=flat-square&logo=anthropic&logoColor=white)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square)
@@ -59,21 +68,30 @@ Full Stack Engineer shipping production software since **2023** across **logisti
 ![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 ![AG Grid](https://img.shields.io/badge/AG_Grid-000000?style=flat-square)
+![Highcharts](https://img.shields.io/badge/Highcharts-8087E8?style=flat-square)
+![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=flat-square)
 ![Mapbox](https://img.shields.io/badge/Mapbox-000000?style=flat-square&logo=mapbox&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
 ### Backend & Data
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Convex](https://img.shields.io/badge/Convex-EE342F?style=flat-square)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Electron.js](https://img.shields.io/badge/Electron.js-47848F?style=flat-square&logo=electron&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
+![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white)
 
 ### DevOps & Quality
 
@@ -82,15 +100,41 @@ Full Stack Engineer shipping production software since **2023** across **logisti
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![pnpm](https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white)
 ![PostHog](https://img.shields.io/badge/PostHog-000000?style=flat-square&logo=posthog&logoColor=white)
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=flat-square&logo=testinglibrary&logoColor=white)
 
 ---
 
 ## Featured Work
+
+### 🚀 My Product
+
+<table>
+<tr>
+<td valign="top">
+
+### 🧪 [CentLabs Pro — Pathology Lab Software](https://centlabspro.com)
+
+_Healthcare · **Founder** & sole builder · Apr 2026–Present_
+
+Fully offline Windows app for a pathology lab's daily work: register patients, enter results, lock a signed report, bill, and keep an encrypted backup on the lab's own PC.
+
+- **30 to 35 lab owners** run their daily work on it, and new labs keep coming on board
+- A signed report is locked, so the result a doctor reads is the result that was approved
+- Encrypted backups stay on the lab's own PC, with no internet needed to work
+- Separate Next.js and Firebase web tool reads a cell-counter photo and fills the readings
+- I talk to lab owners directly, decide what ships next, and support it in production; more features are in progress
+
+`Electron` `React` `TypeScript` `Next.js` `Firebase` `Node.js` `SQLite`
+
+</td>
+</tr>
+</table>
 
 ### 🏢 Client & Enterprise Projects
 
@@ -98,24 +142,9 @@ Full Stack Engineer shipping production software since **2023** across **logisti
 <tr>
 <td width="50%" valign="top">
 
-### 🧪 [CentLabs Pro — Pathology Lab Software](https://centlabspro.com)
-
-_Healthcare · My own product · Self-employed · Apr 2026–Present_
-
-Fully offline Windows app for a pathology lab's daily work: register patients, enter results, lock a signed report, bill, and keep an encrypted backup on the lab's own PC.
-
-- About **10 to 15 labs** use it on a working day
-- A signed report is locked, so the result a doctor reads is the result that was approved
-- Separate web tool reads a cell-counter photo and fills the readings
-
-`Electron` `React` `TypeScript` `Next.js` `Firebase` `Node.js`
-
-</td>
-<td width="50%" valign="top">
-
 ### 🚢 Hafnia — Fleet Platform
 
-_Maritime · Internal web app · Kiya.ai · 2024–2026_
+_Maritime · Internal web app · Kiya.ai · Mar 2024–Apr 2026_
 
 Internal web app for tanker pool operators: fleet status, filters, tables, charts, and maps in one place.
 
@@ -123,16 +152,14 @@ Internal web app for tanker pool operators: fleet status, filters, tables, chart
 - Role-based views, so each person sees only their own data
 - Worked with the people using the screens and turned the workflow into the product
 
-`React` `TypeScript` `TanStack Query` `Mapbox` `Highcharts` `AG Grid`
+`React` `TypeScript` `TanStack Query` `Mapbox` `WeatherLayers` `Highcharts` `AG Grid` `Vite`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🏦 BetaRisk CRM — Banking Platform
 
-_Banking · Client platform · Kiya.ai · 2025_
+_Banking · Client platform · Kiya.ai · Jan 2025–Dec 2025_
 
 Client platform for banks and corporates. I owned the frontend.
 
@@ -143,27 +170,27 @@ Client platform for banks and corporates. I owned the frontend.
 `React` `TypeScript` `Redux Toolkit` `RTK Query` `Material UI` `Cypress`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 📦 [Quloi — Supply Chain Platform](https://app.quloi.com/login)
 
-_Logistics · Full stack · Quloi · 2023_
+_Logistics · Full stack · Quloi · Apr 2023–Sep 2023_
 
 Logistics product for buyers and suppliers: purchase orders, suppliers, and shipment visibility.
 
 - Built features end to end: React and TypeScript screens and the GraphQL and REST APIs behind them
 - Shipments on Google Maps, so a buyer can follow an order from booking through delivery
 
-`React` `TypeScript` `Apollo GraphQL` `REST API` `Google Maps`
+`React` `TypeScript` `Apollo GraphQL` `REST API` `Google Maps` `Tailwind CSS`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🎓 [ePact — Marketing Site](https://epact.app)
 
-_Education · Freelance · 2023–2024_
+_Education · Freelance · Dec 2023–Jan 2024_
 
 Public pages for Envelope, an MIS and CRM for education and training providers in the UK.
 
@@ -173,11 +200,13 @@ Public pages for Envelope, an MIS and CRM for education and training providers i
 `Next.js` `TypeScript` `GSAP` `Framer Motion` `Tailwind CSS`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🎨 [HobbyCue — Community Marketplace](https://hobbycue.com)
 
-_Community · Freelance · 2023_
+_Community · Freelance · Oct 2023–Nov 2023_
 
 Connects hobbyists with people, places, products, and programs for one interest.
 
@@ -185,6 +214,19 @@ Connects hobbyists with people, places, products, and programs for one interest.
 - Sign in with email, Google, or Facebook; sellers can publish a listing
 
 `Next.js` `TypeScript` `Node.js` `MongoDB` `Tailwind CSS`
+
+</td>
+<td width="50%" valign="top">
+
+### 💇 [SalonTreat — At-home Salon Booking](https://play.google.com/store/apps/details?id=com.salontreat.app)
+
+_Beauty · Freelance · Jan 2024–Feb 2024_
+
+Android app for booking salon services at home.
+
+- Built the React Native frontend of the app on the Play Store
+
+`React Native` `TypeScript`
 
 </td>
 </tr>
@@ -242,13 +284,14 @@ All projects: **[azharsayyed.in/projects](https://www.azharsayyed.in/projects)**
 
 ## Experience
 
-### 🧪 CentLabs Pro — Product Engineer (Self-employed)
+### 🧪 CentLabs Pro — Founder & Product Engineer
 
 **Apr 2026 – Present · Aurangabad**
 
-- Building a fully offline Electron app for a pathology lab's daily work: patients, results, signed reports, billing, and encrypted backups
+- Founded and build CentLabs Pro, a fully offline Electron app for a pathology lab's daily work: patients, results, signed reports, billing, and encrypted backups
+- **30 to 35 lab owners** use it today, and the number keeps growing as new labs sign up
 - Built a separate Next.js and Firebase tool that reads a cell-counter photo and fills the readings
-- About 10 to 15 labs use it on a working day
+- Work directly with lab owners to decide what to build next, then ship and support it
 
 ### 🏢 Kiya.ai — Associate Consultant
 
@@ -283,10 +326,12 @@ All projects: **[azharsayyed.in/projects](https://www.azharsayyed.in/projects)**
 <div align="center">
 
 I'm open to full-time roles: on-site in Pune, anywhere in India, or remote.
+Lab owner looking for offline pathology software? Check out **[CentLabs Pro](https://centlabspro.com)**.
 
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit_Site-0ea5e9?style=for-the-badge)](https://www.azharsayyed.in)
+[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/azhar-sayyed-673147179)
 [![Email](https://img.shields.io/badge/✉️_Email-Say_Hello-EA4335?style=for-the-badge)](mailto:azhartsiddiqui@gmail.com)
 
 <br/>
