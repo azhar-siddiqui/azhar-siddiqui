@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=28&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&lines=Azhar+Sayyed;Founder+%40+CentLabs+Pro;Full+Stack+Product+Engineer;Logistics+%C2%B7+Maritime+%C2%B7+Banking+%C2%B7+Healthcare" alt="Typing animation" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=26&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=800&lines=Azhar+Sayyed;Founder+%40+CentLabs+Pro;Full+Stack+Product+Engineer;Logistics+%C2%B7+Maritime+%C2%B7+Banking+%C2%B7+Healthcare" alt="Typing animation" />
 
 <br/>
 
